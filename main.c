@@ -1,8 +1,8 @@
 #include <stdio.h>
 
-double main(void)
+int main(void)
 {
-    double n;
+    int n;
     scanf("%d", &n);
     /* TODO: n が負なら NG、そうでなければ 1+2+...+n を for 文で計算して表示 */
     if (n < 0) {
@@ -10,8 +10,8 @@ double main(void)
     } 
     else 
     {
-        double sum = 0;
-        for (double i = 1; i <= n; i++) {
+        int sum = 0;
+        for (int i = 1; i <= n; i++) {
             sum += i;
         }
 
